@@ -1,3 +1,4 @@
+
 const chat = document.getElementById("chat");
 const userInput = document.getElementById("userInput");
 const sendBtn = document.getElementById("sendBtn");
@@ -93,7 +94,7 @@ userInput.addEventListener("keydown", function(event) {
 clearBtn.addEventListener("click", function() {
     chat.innerHTML = "";
     addMessage(
-        "Hello, darling 😘 I am Victoria AI! ❤️ How can I assist you today? I can help find Google Search results about women's and girls' health. Results are general information, not diagnosis or treatment. Avoid sharing names or identifying details.",
+        "Hello, darling 😘 I am Victoria AI! ❤️ I can reply to greetings in English or Spanish, share basic period guidance, and find Google Search results about women's and girls' health. Health information is general, not a diagnosis or treatment. Avoid sharing names or identifying details.",
         "assistant"
     );
 });
